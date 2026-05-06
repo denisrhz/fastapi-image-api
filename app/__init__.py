@@ -1,0 +1,3 @@
+"""fastapi-image-api — public image processing API."""
+
+__version__ = "0.1.0"

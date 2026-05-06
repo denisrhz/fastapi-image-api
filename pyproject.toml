@@ -1,0 +1,29 @@
+[project]
+name = "fastapi-image-api"
+version = "0.1.0"
+description = "Public REST API for image processing — resize, watermark, format conversion. Built on FastAPI + Pillow."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Denis Ryzhkov", email = "denis.ryzhkov18@gmail.com" }]
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.32",
+  "pillow>=11.0",
+  "python-multipart>=0.0.20",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+  "httpx>=0.28",
+  "ruff>=0.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
