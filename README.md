@@ -95,5 +95,3 @@ to lossy formats.
 - **pytest** + FastAPI's `TestClient`
 - **uv** for dependency management
 
----
-
