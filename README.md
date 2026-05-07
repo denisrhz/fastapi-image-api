@@ -86,29 +86,6 @@ returns `{status, version}`.
 flattens RGBA → RGB before save. WebP and PNG keep alpha. Quality only applies
 to lossy formats.
 
-## Project layout
-
-```
-fastapi-image-api/
-├── app/
-│   ├── __init__.py
-│   ├── main.py            # FastAPI app, CORS, error handler, health
-│   ├── errors.py          # ImageError + typed subclasses
-│   ├── processing.py      # Pillow primitives (pure functions)
-│   └── routes/
-│       └── v1.py          # /v1/resize, /v1/watermark, /v1/format
-├── tests/
-│   ├── conftest.py        # TestClient + PNG fixture factory
-│   ├── test_meta.py
-│   ├── test_resize.py
-│   ├── test_watermark.py
-│   └── test_format.py
-├── Dockerfile
-├── docker-compose.yml
-├── pyproject.toml
-└── README.md
-```
-
 ## Tech
 
 - **Python** 3.11+
@@ -118,12 +95,5 @@ fastapi-image-api/
 - **pytest** + FastAPI's `TestClient`
 - **uv** for dependency management
 
-## License
-
-MIT — see header in `pyproject.toml`.
-
 ---
 
-Built by [Denis Ryzhkov](https://github.com/denisrhz) — full-stack developer
-based in Bratislava 🇸🇰. Available for B2B contract roles in the EU
-(Python / FastAPI / Vue / AI integration).
